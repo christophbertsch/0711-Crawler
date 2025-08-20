@@ -1,0 +1,45 @@
+name: Validate Workspace
+on:
+  pull_request:
+  push:
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Check manifest and workspace.json
+        run: |
+          python - <<'PY'
+          import json, sys, pathlib
+          
+          # Check if this is a workspace repo
+          workspace_files = list(pathlib.Path('.').glob('**/workspace.json'))
+          if not workspace_files:
+              print("No workspace.json found - this is the orchestrator repo")
+              sys.exit(0)
+          
+          for ws_file in workspace_files:
+              ws_dir = ws_file.parent
+              print(f"Validating workspace: {ws_dir}")
+              
+              # Check workspace.json
+              assert ws_file.exists(), f"Missing {ws_file}"
+              ws_data = json.loads(ws_file.read_text())
+              assert "workspace_id" in ws_data, "Missing workspace_id"
+              
+              # Check manifest.json
+              manifest_file = ws_dir / "context/manifest.json"
+              if manifest_file.exists():
+                  manifest_data = json.loads(manifest_file.read_text())
+                  assert isinstance(manifest_data.get("plans", []), list), "Invalid plans format"
+          
+          print("All workspace files validated successfully")
+          PY

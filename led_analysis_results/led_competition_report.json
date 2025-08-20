@@ -1,0 +1,127 @@
+{
+  "analysis_summary": {
+    "total_products": 93,
+    "led_products": 71,
+    "led_percentage": 76.3
+  },
+  "product_categories": {
+    "top_categories": [
+      [
+        "flexband",
+        37
+      ],
+      [
+        "flexstripe",
+        37
+      ],
+      [
+        "lichtschlauch/-band",
+        37
+      ],
+      [
+        "led-lichtband",
+        37
+      ],
+      [
+        "led-lichtschlauch",
+        37
+      ],
+      [
+        "led-lichtschlauch/-band",
+        37
+      ],
+      [
+        "tastdimmer",
+        33
+      ],
+      [
+        "handsteuergerät",
+        29
+      ],
+      [
+        "zubehör für lichtregelsystem",
+        29
+      ],
+      [
+        "lichtregelsystemkomponente",
+        28
+      ]
+    ],
+    "category_insights": [
+      "LED strips and modules are the primary focus",
+      "Transformers and power supplies are key components",
+      "Flexible LED solutions dominate the catalog",
+      "Professional/industrial focus rather than consumer"
+    ]
+  },
+  "pricing_analysis": {
+    "min_price": 2.9,
+    "max_price": 159.0,
+    "avg_price": 63.284507042253516,
+    "median_price": 62.9,
+    "products_with_price": 71
+  },
+  "competitive_landscape": {
+    "major_european_competitors": [
+      {
+        "name": "Amazon Europe",
+        "market_position": "Dominant e-commerce platform",
+        "led_focus": "Consumer LED lighting, strips, smart bulbs",
+        "competitive_advantage": "Prime delivery, vast selection, competitive pricing"
+      },
+      {
+        "name": "Conrad Electronic",
+        "market_position": "Professional electronics retailer",
+        "led_focus": "Industrial LED components, drivers, professional lighting",
+        "competitive_advantage": "Technical expertise, B2B focus, quality components"
+      },
+      {
+        "name": "RS Components",
+        "market_position": "Industrial supplier",
+        "led_focus": "Professional LED modules, industrial lighting",
+        "competitive_advantage": "Same-day delivery, technical support, bulk pricing"
+      },
+      {
+        "name": "OSRAM",
+        "market_position": "LED technology leader",
+        "led_focus": "Premium LED solutions, automotive, specialty applications",
+        "competitive_advantage": "Innovation, quality, brand recognition"
+      },
+      {
+        "name": "Philips Lighting (Signify)",
+        "market_position": "Global lighting leader",
+        "led_focus": "Smart lighting, Hue ecosystem, professional solutions",
+        "competitive_advantage": "Brand strength, ecosystem integration, innovation"
+      }
+    ],
+    "market_trends": [
+      "Smart LED integration with IoT platforms",
+      "Energy efficiency regulations driving LED adoption",
+      "Customizable LED strips for architectural lighting",
+      "Industrial automation requiring specialized LED solutions",
+      "Sustainable lighting solutions gaining importance"
+    ],
+    "competitive_strategies": [
+      "Focus on specialized LED modules and industrial applications",
+      "Emphasize technical support and customization capabilities",
+      "Target B2B customers with bulk pricing and technical expertise",
+      "Develop partnerships with system integrators and OEMs",
+      "Highlight Austrian/European manufacturing quality"
+    ]
+  },
+  "key_findings": [
+    "ISOLED has 71 LED products in their catalog",
+    "Strong focus on LED strips, modules, and flexible lighting solutions",
+    "Professional/industrial market positioning",
+    "Austrian manufacturer competing against major European retailers",
+    "Opportunity to emphasize technical expertise and customization"
+  ],
+  "recommendations": [
+    "Position as premium alternative to mass-market LED solutions",
+    "Emphasize Austrian/European manufacturing quality",
+    "Target system integrators and professional installers",
+    "Develop technical content marketing to showcase expertise",
+    "Consider partnerships with major distributors like Conrad or RS Components",
+    "Focus on customizable LED solutions for architectural applications"
+  ]
+}
